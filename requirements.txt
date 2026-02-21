@@ -1,0 +1,7 @@
+# Core Dependencies for Sentiment-Aware Conversational AI
+transformers>=4.30.0
+torch>=2.0.0
+textblob>=0.17.1
+
+# Note: After installation, run the following command to download TextBlob corpora:
+# python -m textblob.download_corpora
